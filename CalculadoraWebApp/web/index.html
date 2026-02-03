@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora Web</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<h2>Calculadora Web</h2>
+
+<form action="CalculadoraServlet" method="post">
+
+    <label>Primer número:</label><br>
+    <input type="number" name="num1" step="any" required><br><br>
+
+    <label>Segundo número:</label><br>
+    <input type="number" name="num2" step="any" required><br><br>
+
+    <label>Operación:</label><br>
+    <select name="operacion">
+        <option value="suma">Suma</option>
+        <option value="resta">Resta</option>
+        <option value="multiplicacion">Multiplicación</option>
+        <option value="division">División</option>
+    </select><br><br>
+
+    <input type="submit" value="Calcular">
+
+</form>
+
+</body>
+</html>
